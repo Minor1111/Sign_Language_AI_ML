@@ -22,6 +22,7 @@ TINT = RGBColor(0xF1, 0xF5, 0xFA)
 ORANGE_TINT = RGBColor(0xFD, 0xF0, 0xE4)
 WHITE = RGBColor(0xFF, 0xFF, 0xFF)
 FONT = "맑은 고딕"
+REPO = "https://github.com/Minor1111/Sign_Language_AI_ML"
 
 prs = Presentation(TEMPLATE)
 slides = list(prs.slides)
@@ -127,6 +128,7 @@ set_text(shape_named(s, "TextBox 10"), "Assignment 03")
 text(s, 0.74, 4.42, 9.0, 0.45, "한국수어 3동작(괜찮다 · 미안하다 · 아니다) 영상의 3D 모션 데이터 후처리",
      size=18, color=WHITE)
 text(s, 0.74, 5.05, 6.0, 0.4, "20242185 서정원", size=14, color=WHITE)
+text(s, 0.74, 5.45, 9.0, 0.4, "GitHub  " + REPO, size=14, color=WHITE)
 
 # ---------------------------------------------------------------- 2. data + problems
 s = slides[1]
@@ -191,7 +193,7 @@ text(s, x0 + 0.22, 6.25, 8.0, 0.55,
      [[("Unity 시각화 (Bonus)  ", {"bold": True, "color": ORANGE}),
        ("75관절 CSV 로더 · 손 회전과 손가락 마디 리타게팅 · 반복/느린 재생 추가", {})]],
      size=12, color=INK, anchor=MSO_ANCHOR.MIDDLE)
-code_note(s, "Code: scripts/p1_2_post_processing_local.py  ·  Unity: BlazeDataExtraction.cs, BlazePoseDataFile.cs")
+code_note(s, REPO + "  ·  scripts/p1_2_post_processing_local.py  ·  unity_scripts/")
 
 # ---------------------------------------------------------------- 4. results (numbers)
 s = slides[3]
